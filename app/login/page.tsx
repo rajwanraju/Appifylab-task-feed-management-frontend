@@ -32,16 +32,16 @@ export default function LoginPage() {
         <img src="/dark_shape2.svg" alt="" className="_dark_shape _dark_shape_opacity" />
       </div>
       <div className="_social_login_wrap">
-        <div className="mx-auto px-3" style={{maxWidth:"1200px"}}>
+        <div className="container">
           <div className="flex items-center flex-wrap -mx-3">
-            <div className="lg:w-2/3 xl:w-2/3 px-3 hidden lg:block">
+            <div className="lg:w-2/3 xl:w-2/3 px-1 hidden lg:block">
               <div className="_social_login_left">
                 <div className="_social_login_left_image">
                   <img src="/login.png" alt="Login" className="_left_img" />
                 </div>
               </div>
             </div>
-            <div className="lg:w-1/3 xl:w-1/3 px-3">
+            <div className="lg:w-1/3 xl:w-1/3 px-1">
               <LoginForm />
             </div>
           </div>

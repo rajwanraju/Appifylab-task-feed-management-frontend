@@ -59,7 +59,7 @@ export function LoginForm() {
           <label className="_social_login_label _mar_b8">Email</label>
           <input
             type="email"
-            className={`block w-full rounded border px-3 py-2 text-sm _social_login_input ${errors.email ? "border-red-500" : "border-gray-300"}`}
+            className={`block w-full px-3 py-2 text-sm _social_login_input ${errors.email ? "border-red-500" : ""}`}
             placeholder="Enter your email"
             {...register("email")}
           />
@@ -72,7 +72,7 @@ export function LoginForm() {
           <label className="_social_login_label _mar_b8">Password</label>
           <input
             type="password"
-            className={`block w-full rounded border px-3 py-2 text-sm _social_login_input ${errors.password ? "border-red-500" : "border-gray-300"}`}
+            className={`block w-full px-3 py-2 text-sm _social_login_input ${errors.password ? "border-red-500" : ""}`}
             placeholder="Enter your password"
             {...register("password")}
           />
